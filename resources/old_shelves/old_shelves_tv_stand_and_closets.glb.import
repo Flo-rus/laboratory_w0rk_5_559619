@@ -1,0 +1,210 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://duf6ib6m52dab"
+path="res://.godot/imported/old_shelves_tv_stand_and_closets.glb-fb5020e7428653454bc8103a3615fc65.scn"
+
+[deps]
+
+source_file="res://resources/old_shelves/old_shelves_tv_stand_and_closets.glb"
+dest_files=["res://.godot/imported/old_shelves_tv_stand_and_closets.glb-fb5020e7428653454bc8103a3615fc65.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"meshes": {
+"Sketchfab_Scene_Left door01_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_Left door01_Material #25_0.res",
+"save_to_file/path": "uid://5ou4utejhglt"
+},
+"Sketchfab_Scene_Object010_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/old_shelves/Sketchfab_Scene_Object010_Material #25_0.res",
+"save_to_file/path": "uid://dcwdkim3r88tc"
+},
+"Sketchfab_Scene_Small closet_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_Small closet_Material #25_0.res",
+"save_to_file/path": "uid://cvu6m0l1434e0"
+},
+"Sketchfab_Scene_book shelf_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_book shelf_Material #25_0.res",
+"save_to_file/path": "uid://dwgkfcwv3v776"
+},
+"Sketchfab_Scene_broken door left_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_broken door left_Material #25_0.res",
+"save_to_file/path": "uid://q0gblkb0m6m6"
+},
+"Sketchfab_Scene_broken door right_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_broken door right_Material #25_0.res",
+"save_to_file/path": "uid://dxul6876c2s67"
+},
+"Sketchfab_Scene_closet003_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_closet003_Material #25_0.res",
+"save_to_file/path": "uid://c5sy5ubkt6fl1"
+},
+"Sketchfab_Scene_closet004_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_closet004_Material #25_0.res",
+"save_to_file/path": "uid://biydnd4gu5bnu"
+},
+"Sketchfab_Scene_closet01_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_closet01_Material #25_0.res",
+"save_to_file/path": "uid://bjwm1pcgll3ep"
+},
+"Sketchfab_Scene_closet02_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_closet02_Material #25_0.res",
+"save_to_file/path": "uid://drvvhypl1elw1"
+},
+"Sketchfab_Scene_closet_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_closet_Material #25_0.res",
+"save_to_file/path": "uid://bab4bww5plijr"
+},
+"Sketchfab_Scene_left door 02_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_left door 02_Material #25_0.res",
+"save_to_file/path": "uid://cen7d48dan0cu"
+},
+"Sketchfab_Scene_left door 03_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_left door 03_Material #25_0.res",
+"save_to_file/path": "uid://bxpnmtqrh2ad4"
+},
+"Sketchfab_Scene_left door 04_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_left door 04_Material #25_0.res",
+"save_to_file/path": "uid://clmkqi7wlrnrr"
+},
+"Sketchfab_Scene_right door 01_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_right door 01_Material #25_0.res",
+"save_to_file/path": "uid://b3arhd0b8yiqv"
+},
+"Sketchfab_Scene_right door 02_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_right door 02_Material #25_0.res",
+"save_to_file/path": "uid://c2do35mg2x281"
+},
+"Sketchfab_Scene_right door 03_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_right door 03_Material #25_0.res",
+"save_to_file/path": "uid://lpravrsexwyy"
+},
+"Sketchfab_Scene_right door 04_Material #25_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://resources/shelf/Sketchfab_Scene_right door 04_Material #25_0.res",
+"save_to_file/path": "uid://0ek5lr1g72um"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

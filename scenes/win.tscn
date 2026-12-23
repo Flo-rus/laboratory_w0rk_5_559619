@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://wwrh3kdwarrp"]
+
+[ext_resource type="Script" uid="uid://t8keunatj11u" path="res://scripts/Win.cs" id="1_r4oei"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
+font_size = 55
+
+[node name="lose" type="Control" unique_id=722926035]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r4oei")
+
+[node name="Label" type="Label" parent="." unique_id=1084164983]
+layout_mode = 0
+offset_left = 395.0
+offset_top = 154.0
+offset_right = 782.0
+offset_bottom = 265.0
+text = "Ура победа"
+label_settings = SubResource("LabelSettings_xrivr")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button2" type="Button" parent="." unique_id=1077126444]
+layout_mode = 0
+offset_left = 532.0
+offset_top = 441.0
+offset_right = 662.0
+offset_bottom = 514.0
+text = "Выход
+"
+
+[node name="Button" type="Button" parent="." unique_id=1548435578]
+layout_mode = 0
+offset_left = 482.0
+offset_top = 344.0
+offset_right = 710.0
+offset_bottom = 418.0
+text = "Начать заново"
+
+[connection signal="pressed" from="Button2" to="." method="Quit"]
+[connection signal="pressed" from="Button" to="." method="Restart"]

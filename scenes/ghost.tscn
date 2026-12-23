@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://s08bb4v2rxbx"]
+
+[ext_resource type="Script" uid="uid://biw2cyf8isrdf" path="res://scripts/Ghost.cs" id="1_bbnym"]
+[ext_resource type="Script" uid="uid://bcsfw5r361um4" path="res://scripts/components/VisibilityComponent.cs" id="1_l5lq6"]
+[ext_resource type="Script" uid="uid://cd7dh8xgwxap5" path="res://scripts/components/MoveComponent.cs" id="2_bbnym"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_k5nrt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e0fjy"]
+no_depth_test = true
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n7mfn"]
+material = SubResource("StandardMaterial3D_e0fjy")
+size = Vector3(0.1, 0.1, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e5a5l"]
+no_depth_test = true
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_e0fjy"]
+material = SubResource("StandardMaterial3D_e5a5l")
+size = Vector3(0.088012695, 0.27294922, 0.72143555)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_82iq7"]
+no_depth_test = true
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ov3r1"]
+material = SubResource("StandardMaterial3D_82iq7")
+size = Vector3(1, 2.368042, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xrivr"]
+radius = 9.4134035
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_13qdw"]
+radius = 1.1887916
+
+[node name="Ghost" type="CharacterBody3D" unique_id=1116680138 node_paths=PackedStringArray("WayPoints", "moveComponent") groups=["enemy"]]
+collision_layer = 3
+collision_mask = 0
+script = ExtResource("1_bbnym")
+WayPoints = []
+moveComponent = NodePath("MoveComponent")
+DamageAmount = 3.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1490619190]
+transform = Transform3D(0.9999401, 0, -0.010947205, 0, 1, 0, 0.010947205, 0, 0.9999401, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_k5nrt")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1891521790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5019536, 1.2023802, 0.35813844)
+mesh = SubResource("BoxMesh_n7mfn")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1881061177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5019536, 1.2023802, -0.34890562)
+mesh = SubResource("BoxMesh_n7mfn")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=452658447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.49349272, 0.64928246, 0.012573242)
+mesh = SubResource("BoxMesh_e0fjy")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=73519977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.684021, 0)
+mesh = SubResource("BoxMesh_ov3r1")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1444218010]
+script = ExtResource("1_l5lq6")
+metadata/_custom_type_script = "uid://bcsfw5r361um4"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2123907806]
+shape = SubResource("SphereShape3D_xrivr")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1146466796]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+target_position = Vector3(0, 9, 0)
+
+[node name="MoveComponent" type="Node" parent="." unique_id=1595377442 node_paths=PackedStringArray("TargetSource", "raycast")]
+script = ExtResource("2_bbnym")
+TargetSource = NodePath("../Area3D")
+MaxMoveSpeed = 170.0
+AttackDistance = 0.0
+raycast = NodePath("../RayCast3D")
+metadata/_custom_type_script = "uid://cd7dh8xgwxap5"
+
+[node name="DamageArea" type="Area3D" parent="." unique_id=1676103121]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DamageArea" unique_id=1884538430]
+shape = SubResource("SphereShape3D_13qdw")
+
+[node name="DamageCooldown" type="Timer" parent="." unique_id=1499762687]
+autostart = true
+
+[connection signal="timeout" from="DamageCooldown" to="." method="OnDamageTimeout"]

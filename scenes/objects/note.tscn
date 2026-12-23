@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dmetrgyqsgqiy"]
+
+[ext_resource type="PackedScene" uid="uid://dwm6ryffsljb8" path="res://resources/note/Note.glb" id="1_4tyip"]
+[ext_resource type="Script" uid="uid://c0mk3tltyek0y" path="res://scripts/objects/Note.cs" id="1_il1cl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xrivr"]
+size = Vector3(0.6477051, 0.078308105, 0.39343262)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ndos4"]
+font_size = 48
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 8
+shadow_color = Color(0, 0, 0, 0.3529412)
+
+[node name="Note" type="StaticBody3D" unique_id=677233649]
+collision_layer = 3
+script = ExtResource("1_il1cl")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1104801643 instance=ExtResource("1_4tyip")]
+transform = Transform3D(-1.0490733e-08, -0.24, 0, 0.24, -1.0490733e-08, 0, 0, 0, 0.24, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=552770375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024490505, 0.06448364, 0.043467253)
+shape = SubResource("BoxShape3D_xrivr")
+
+[node name="CanvasLayer" type="Node" parent="." unique_id=920006348]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=832336440]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -176.5
+offset_top = -33.5
+offset_right = 176.5
+offset_bottom = 33.5
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_ndos4")
+horizontal_alignment = 1
+vertical_alignment = 1

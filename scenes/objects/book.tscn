@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://c1ju45xcaich"]
+
+[ext_resource type="Script" uid="uid://dqr86ioxpv1pl" path="res://scripts/objects/Book.cs" id="1_07o31"]
+[ext_resource type="PackedScene" uid="uid://cimw81845jwic" path="res://resources/book/medieval_open_book_2.glb" id="1_yruyl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xrivr"]
+size = Vector3(1.9959297, 0.4984988, 1.383)
+
+[sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
+font_size = 48
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 8
+shadow_color = Color(0, 0, 0, 0.3529412)
+
+[node name="Book" type="StaticBody3D" unique_id=1910924336]
+collision_layer = 3
+script = ExtResource("1_07o31")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=62938090]
+transform = Transform3D(0.43, 0, 0, 0, 0.43, 0, 0, 0, 0.43, -0.0030525625, 0.006571293, -0.008706689)
+shape = SubResource("BoxShape3D_xrivr")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1308968013 instance=ExtResource("1_yruyl")]
+transform = Transform3D(0.43, 0, 0, 0, -1.8795896e-08, 0.43, 0, -0.43, -1.8795896e-08, 0, 0, 0)
+
+[node name="CanvasLayer" type="Node" parent="." unique_id=1863924342]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=284066369]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -176.5
+offset_top = -33.5
+offset_right = 176.5
+offset_bottom = 33.5
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_xrivr")
+horizontal_alignment = 1
+vertical_alignment = 1

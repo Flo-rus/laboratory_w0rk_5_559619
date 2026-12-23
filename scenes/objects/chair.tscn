@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bg06af8rvvlg5"]
+
+[ext_resource type="Script" uid="uid://b8btgqaex0gn0" path="res://scripts/objects/Chair.cs" id="1_rjlyr"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_xrivr"]
+size = Vector3(0.5, 0.02, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b1lj4"]
+albedo_color = Color(0.32088137, 0.13225958, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_13qdw"]
+size = Vector3(0.05, 0.8, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_13qdw"]
+size = Vector3(0.5, 0.806, 0.505)
+
+[node name="Chair" type="StaticBody3D" unique_id=810638071]
+collision_layer = 3
+script = ExtResource("1_rjlyr")
+Health = 15.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1896428304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7441417, 0)
+mesh = SubResource("BoxMesh_xrivr")
+surface_material_override/0 = SubResource("StandardMaterial3D_b1lj4")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1606631965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22032912, 0.35174873, 0.22102633)
+mesh = SubResource("BoxMesh_13qdw")
+surface_material_override/0 = SubResource("StandardMaterial3D_b1lj4")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1946732191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22032912, 0.35174873, -0.21030429)
+mesh = SubResource("BoxMesh_13qdw")
+surface_material_override/0 = SubResource("StandardMaterial3D_b1lj4")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=1014803890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21942316, 0.35174873, -0.21030429)
+mesh = SubResource("BoxMesh_13qdw")
+surface_material_override/0 = SubResource("StandardMaterial3D_b1lj4")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=5205275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21942316, 0.35174873, 0.22379586)
+mesh = SubResource("BoxMesh_13qdw")
+surface_material_override/0 = SubResource("StandardMaterial3D_b1lj4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=123341504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35194397, 0)
+shape = SubResource("BoxShape3D_13qdw")

@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://kgruyrlhopi5"]
+
+[ext_resource type="Script" uid="uid://dv3c13w4rncvi" path="res://scripts/objects/shelf.cs" id="1_l44xw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xrivr"]
+size = Vector3(2.9059448, 5.0671387, 0.8561449)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l44xw"]
+size = Vector3(0.21807861, 5.0671387, 1.5733185)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e5a5l"]
+albedo_color = Color(1, 0, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n7mfn"]
+material = SubResource("StandardMaterial3D_e5a5l")
+size = Vector3(2.8209229, 0.38183594, 1.5219116)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ov3r1"]
+albedo_color = Color(1, 0, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_e0fjy"]
+material = SubResource("StandardMaterial3D_ov3r1")
+size = Vector3(0.25598145, 7.1763, 1.6030884)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_82iq7"]
+albedo_color = Color(1, 0, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_e5a5l"]
+material = SubResource("StandardMaterial3D_82iq7")
+size = Vector3(1.1967468, 6.8818817, 0.18310547)
+
+[node name="Shelf" type="StaticBody3D" unique_id=793379924 node_paths=PackedStringArray("QuitPosition", "InsidePosition")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+collision_layer = 3
+script = ExtResource("1_l44xw")
+QuitPosition = NodePath("Marker3D2")
+InsidePosition = NodePath("Marker3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=18106571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.025726318, 2.4864502, 1.229454)
+shape = SubResource("BoxShape3D_xrivr")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=69159564]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3182068, 2.4864502, 0.06349945)
+shape = SubResource("BoxShape3D_l44xw")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1950632750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3747821, 2.4864502, 0.06349945)
+shape = SubResource("BoxShape3D_l44xw")
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=840242080]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, -0.13032937, -0.03670311)
+
+[node name="Marker3D2" type="Marker3D" parent="." unique_id=1452626186]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 2.372)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1142360261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08660889, 0.47630548, 0.05532837)
+mesh = SubResource("BoxMesh_n7mfn")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1320975037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08660889, 6.190187, 0.05532837)
+mesh = SubResource("BoxMesh_n7mfn")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=510261150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2444555, 2.823639, 0.04525757)
+mesh = SubResource("BoxMesh_e0fjy")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=2003668600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4053901, 2.8050146, 0.04525757)
+mesh = SubResource("BoxMesh_e0fjy")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=371617184]
+transform = Transform3D(0.9124507, 0, -0.40918678, 0, 1, 0, 0.40918678, 0, 0.9124507, -0.91028994, 2.9409409, 0.9912543)
+mesh = SubResource("BoxMesh_e5a5l")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="." unique_id=2134390847]
+transform = Transform3D(0.9121201, 0, 0.40992305, 0, 1, 0, -0.40992305, 0, 0.9121201, 0.68853587, 2.9359643, 0.9912543)
+mesh = SubResource("BoxMesh_e5a5l")
